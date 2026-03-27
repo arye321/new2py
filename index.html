@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StaticSpark - A blazing fast static site">
+  <title>Home — StaticSpark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/globals.css">
+  <link rel="stylesheet" href="/css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo" id="nav-logo">
+        <span class="nav__logo-icon">⚡</span>
+        <span>Static<strong>Spark</strong></span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/" class="nav__link" data-route="/">Home</a></li>
+        <li><a href="/about" class="nav__link" data-route="/about">About</a></li>
+        <li><a href="/features" class="nav__link" data-route="/features">Features</a></li>
+
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main" id="main-content">
+    
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero__orb hero__orb--1"></div>
+  <div class="hero__orb hero__orb--2"></div>
+  <div class="hero__orb hero__orb--3"></div>
+
+  <div class="hero__container">
+    <div class="hero__badge">⚡ Static Sites, Supercharged</div>
+    <h1 class="hero__title">
+      Build faster with<br>
+      <span class="hero__title-gradient">StaticSpark</span>
+    </h1>
+    <p class="hero__subtitle">
+      A lightweight dev stack for static websites. Hot reload, file-based routing,
+      and layout templates — zero complexity, pure speed.
+    </p>
+    <div class="hero__actions">
+      <a href="/features" class="btn btn--primary" id="hero-cta">Explore Features</a>
+      <a href="/about" class="btn btn--secondary" id="hero-learn">Learn More →</a>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="section section--alt" id="how-it-works">
+  <div class="section__container">
+    <div class="section__header">
+      <p class="section__label">How It Works</p>
+      <h2 class="section__title">Simple by design</h2>
+      <p class="section__desc">
+        Drop HTML files in <code>/pages</code>, add styles to <code>/public</code>,
+        and let StaticSpark handle routing and hot reload automatically.
+      </p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card" id="card-routing">
+        <div class="card__icon">📁</div>
+        <h3 class="card__title">File-Based Routing</h3>
+        <p class="card__text">
+          Every <code>.html</code> file in <code>/pages</code> becomes a route.
+          <code>pages/about.html</code> → <code>/about</code>. Nested folders work too.
+        </p>
+      </div>
+      <div class="card" id="card-reload">
+        <div class="card__icon">⚡</div>
+        <h3 class="card__title">Instant Hot Reload</h3>
+        <p class="card__text">
+          WebSocket-powered live reload. Edit any file and see changes instantly.
+          CSS changes inject without a full page reload.
+        </p>
+      </div>
+      <div class="card" id="card-layouts">
+        <div class="card__icon">🧩</div>
+        <h3 class="card__title">Layout Templates</h3>
+        <p class="card__text">
+          Define reusable layouts in <code>/layouts</code>. Pages declare their layout
+          with a simple HTML comment. No build step, no engine.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Project Structure -->
+<section class="section" id="structure">
+  <div class="section__container">
+    <div class="section__header">
+      <p class="section__label">Project Structure</p>
+      <h2 class="section__title">Everything has a place</h2>
+    </div>
+
+    <div class="code-block" id="code-structure">
+      <div class="code-block__header">
+        <span class="code-block__dot code-block__dot--red"></span>
+        <span class="code-block__dot code-block__dot--yellow"></span>
+        <span class="code-block__dot code-block__dot--green"></span>
+        <span class="code-block__title">project structure</span>
+      </div>
+      <code>
+<span class="code-purple">my-site/</span>
+├── <span class="code-blue">pages/</span>              <span class="code-comment">← file-based routes</span>
+│   ├── index.html        <span class="code-comment">← /</span>
+│   ├── about.html        <span class="code-comment">← /about</span>
+│   └── <span class="code-blue">blog/</span>
+│       └── index.html    <span class="code-comment">← /blog</span>
+├── <span class="code-green">public/</span>             <span class="code-comment">← static assets</span>
+│   ├── <span class="code-green">css/</span>
+│   └── <span class="code-green">js/</span>
+├── <span class="code-orange">layouts/</span>            <span class="code-comment">← reusable templates</span>
+│   └── default.html
+├── server.js             <span class="code-comment">← dev server</span>
+└── package.json
+      </code>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats" id="stats">
+      <div class="stat">
+        <div class="stat__number">0</div>
+        <div class="stat__label">Build Steps</div>
+      </div>
+      <div class="stat">
+        <div class="stat__number">3</div>
+        <div class="stat__label">Dependencies</div>
+      </div>
+      <div class="stat">
+        <div class="stat__number">&lt;50ms</div>
+        <div class="stat__label">Hot Reload</div>
+      </div>
+      <div class="stat">
+        <div class="stat__number">∞</div>
+        <div class="stat__label">Flexibility</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section--alt" id="cta" style="text-align: center; padding: 100px 24px;">
+  <div class="section__container">
+    <h2 class="section__title">Ready to start building?</h2>
+    <p class="section__desc" style="margin-bottom: 32px;">
+      Run <code>npm run dev</code> and start creating pages.
+    </p>
+    <a href="/features" class="btn btn--primary">See All Features</a>
+  </div>
+</section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="site-footer">
+    <div class="footer__container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="/" class="nav__logo">
+            <span class="nav__logo-icon">⚡</span>
+            <span>Static<strong>Spark</strong></span>
+          </a>
+          <p class="footer__tagline">Simple. Fast. Beautiful.<br>Static sites done right.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/features">Features</a></li>
+
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Stack</h4>
+          <ul>
+            <li>HTML / CSS / JS</li>
+            <li>File-Based Routing</li>
+            <li>Hot Reload</li>
+            <li>Layout Templates</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 StaticSpark. Built with ⚡</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    // Highlight active nav link
+    document.querySelectorAll('.nav__link').forEach(link => {
+      if (link.dataset.route === '/') {
+        link.classList.add('nav__link--active');
+      }
+    });
+  </script>
+</body>
+</html>

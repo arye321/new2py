@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StaticSpark - A blazing fast static site">
+  <title>Features — StaticSpark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/globals.css">
+  <link rel="stylesheet" href="/css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo" id="nav-logo">
+        <span class="nav__logo-icon">⚡</span>
+        <span>Static<strong>Spark</strong></span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/" class="nav__link" data-route="/">Home</a></li>
+        <li><a href="/about" class="nav__link" data-route="/about">About</a></li>
+        <li><a href="/features" class="nav__link" data-route="/features">Features</a></li>
+
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main" id="main-content">
+    
+<section class="page-header" id="features-header">
+  <h1 class="page-header__title">All <span class="hero__title-gradient">Features</span></h1>
+  <p class="page-header__subtitle">
+    Everything you need for a fast static site workflow. No bloat, just essentials.
+  </p>
+</section>
+
+<section class="section" id="features-routing">
+  <div class="section__container">
+    <div class="section__header">
+      <p class="section__label">Core Feature</p>
+      <h2 class="section__title">📁 File-Based Routing</h2>
+      <p class="section__desc">
+        Your file system <em>is</em> your router. No configuration files, 
+        no route definitions — just organize your pages naturally.
+      </p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card" id="feat-basic">
+        <div class="card__icon">📄</div>
+        <h3 class="card__title">Basic Routes</h3>
+        <p class="card__text">
+          <code>pages/about.html</code> → <code>/about</code><br>
+          <code>pages/index.html</code> → <code>/</code><br>
+          Clean, predictable URLs from your file names.
+        </p>
+      </div>
+      <div class="card" id="feat-nested">
+        <div class="card__icon">📂</div>
+        <h3 class="card__title">Nested Routes</h3>
+        <p class="card__text">
+          <code>pages/blog/index.html</code> → <code>/blog</code><br>
+          <code>pages/blog/post.html</code> → <code>/blog/post</code><br>
+          Create deep page hierarchies with folders.
+        </p>
+      </div>
+      <div class="card" id="feat-dynamic">
+        <div class="card__icon">🔀</div>
+        <h3 class="card__title">Dynamic Routes</h3>
+        <p class="card__text">
+          <code>pages/blog/[slug].html</code> → <code>/blog/:slug</code><br>
+          Use bracket notation for dynamic segments. 
+          Access params in your JavaScript.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="features-reload">
+  <div class="section__container">
+    <div class="section__header">
+      <p class="section__label">Developer Experience</p>
+      <h2 class="section__title">⚡ Hot Reload</h2>
+      <p class="section__desc">
+        See your changes the instant you save. No manual refresh needed.
+      </p>
+    </div>
+
+    <div class="feature-list">
+      <div class="feature-item" id="feat-ws">
+        <div class="feature-item__icon">🔌</div>
+        <div class="feature-item__content">
+          <h3>WebSocket Connection</h3>
+          <p>A lightweight WebSocket client is auto-injected into your pages during development. Zero config, zero code on your part.</p>
+        </div>
+      </div>
+      <div class="feature-item" id="feat-css-inject">
+        <div class="feature-item__icon">🎨</div>
+        <div class="feature-item__content">
+          <h3>CSS-Only Injection</h3>
+          <p>CSS changes are applied without a full page reload — your page state, scroll position, and form inputs are preserved.</p>
+        </div>
+      </div>
+      <div class="feature-item" id="feat-full-reload">
+        <div class="feature-item__icon">🔄</div>
+        <div class="feature-item__content">
+          <h3>Smart Full Reload</h3>
+          <p>HTML and JS changes trigger a full page reload. The client auto-reconnects if the server restarts.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features-layouts">
+  <div class="section__container">
+    <div class="section__header">
+      <p class="section__label">Composition</p>
+      <h2 class="section__title">🧩 Layout Templates</h2>
+      <p class="section__desc">
+        Avoid repeating your nav, footer, and head tags on every page.
+      </p>
+    </div>
+
+    <div class="code-block" style="max-width: 600px; margin: 0 auto;" id="code-layout-usage">
+      <div class="code-block__header">
+        <span class="code-block__dot code-block__dot--red"></span>
+        <span class="code-block__dot code-block__dot--yellow"></span>
+        <span class="code-block__dot code-block__dot--green"></span>
+        <span class="code-block__title">pages/about.html</span>
+      </div>
+      <code>
+<span class="code-comment">&lt;!-- layout: default --&gt;</span>
+<span class="code-comment">&lt;!-- title: About Us --&gt;</span>
+
+<span class="code-blue">&lt;section</span> <span class="code-green">class=</span><span class="code-orange">"hero"</span><span class="code-blue">&gt;</span>
+  <span class="code-blue">&lt;h1&gt;</span>About Our Team<span class="code-blue">&lt;/h1&gt;</span>
+  <span class="code-blue">&lt;p&gt;</span>Your page content here...<span class="code-blue">&lt;/p&gt;</span>
+<span class="code-blue">&lt;/section&gt;</span>
+      </code>
+    </div>
+
+    <div class="card-grid" style="margin-top: 40px;">
+      <div class="card" id="feat-slots">
+        <div class="card__icon">📥</div>
+        <h3 class="card__title">Content Slots</h3>
+        <p class="card__text">
+          Use <code>{{ content }}</code> in your layout to place page content. 
+          <code>Features</code> for the page title. Simple template variables, no engine.
+        </p>
+      </div>
+      <div class="card" id="feat-nav-active">
+        <div class="card__icon">🧭</div>
+        <h3 class="card__title">Active Nav</h3>
+        <p class="card__text">
+          <code>/features</code> returns the current route, so you can 
+          highlight the active nav link. Works automatically per page.
+        </p>
+      </div>
+      <div class="card" id="feat-build">
+        <div class="card__icon">📦</div>
+        <h3 class="card__title">Production Build</h3>
+        <p class="card__text">
+          Run <code>npm run build</code> to render all layouts and output 
+          production-ready static HTML to <code>/dist</code>. Deploy anywhere.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="site-footer">
+    <div class="footer__container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="/" class="nav__logo">
+            <span class="nav__logo-icon">⚡</span>
+            <span>Static<strong>Spark</strong></span>
+          </a>
+          <p class="footer__tagline">Simple. Fast. Beautiful.<br>Static sites done right.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/features">Features</a></li>
+
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Stack</h4>
+          <ul>
+            <li>HTML / CSS / JS</li>
+            <li>File-Based Routing</li>
+            <li>Hot Reload</li>
+            <li>Layout Templates</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 StaticSpark. Built with ⚡</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    // Highlight active nav link
+    document.querySelectorAll('.nav__link').forEach(link => {
+      if (link.dataset.route === '/features') {
+        link.classList.add('nav__link--active');
+      }
+    });
+  </script>
+</body>
+</html>

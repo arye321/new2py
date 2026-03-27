@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StaticSpark - A blazing fast static site">
+  <title>About — StaticSpark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/globals.css">
+  <link rel="stylesheet" href="/css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo" id="nav-logo">
+        <span class="nav__logo-icon">⚡</span>
+        <span>Static<strong>Spark</strong></span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/" class="nav__link" data-route="/">Home</a></li>
+        <li><a href="/about" class="nav__link" data-route="/about">About</a></li>
+        <li><a href="/features" class="nav__link" data-route="/features">Features</a></li>
+
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main" id="main-content">
+    
+<section class="page-header" id="about-header">
+  <h1 class="page-header__title">About <span class="hero__title-gradient">StaticSpark</span></h1>
+  <p class="page-header__subtitle">
+    A minimal, opinionated dev stack for people who love static sites 
+    but hate over-engineered toolchains.
+  </p>
+</section>
+
+<section class="section" id="about-content">
+  <div class="section__container">
+    <div class="card-grid" style="grid-template-columns: 1fr 1fr;">
+      <div class="card" id="about-philosophy">
+        <div class="card__icon">💡</div>
+        <h3 class="card__title">Philosophy</h3>
+        <p class="card__text">
+          Modern web development shouldn't require 500MB of <code>node_modules</code>, 
+          a build pipeline, and a PhD in configuration. StaticSpark strips it back 
+          to what matters: writing HTML, CSS, and JS — with just enough tooling to 
+          keep you productive.
+        </p>
+      </div>
+      <div class="card" id="about-approach">
+        <div class="card__icon">🎯</div>
+        <h3 class="card__title">Approach</h3>
+        <p class="card__text">
+          Three core features: file-based routing, hot reload, and layout templates. 
+          Nothing more, nothing less. Your pages are plain HTML. Your styles are plain CSS. 
+          Your scripts are plain JS. No transpilation, no bundling, no magic.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="about-stack">
+  <div class="section__container">
+    <div class="section__header">
+      <p class="section__label">The Stack</p>
+      <h2 class="section__title">What powers StaticSpark</h2>
+    </div>
+
+    <div class="feature-list">
+      <div class="feature-item" id="stack-node">
+        <div class="feature-item__icon">🟢</div>
+        <div class="feature-item__content">
+          <h3>Node.js HTTP Server</h3>
+          <p>A lightweight custom server that handles routing and serves your pages. No framework overhead — just the built-in <code>http</code> module.</p>
+        </div>
+      </div>
+      <div class="feature-item" id="stack-ws">
+        <div class="feature-item__icon">🔌</div>
+        <div class="feature-item__content">
+          <h3>WebSocket (ws)</h3>
+          <p>Real-time browser communication for instant hot reload. CSS changes are injected without a full page refresh.</p>
+        </div>
+      </div>
+      <div class="feature-item" id="stack-chokidar">
+        <div class="feature-item__icon">👁</div>
+        <div class="feature-item__content">
+          <h3>Chokidar File Watcher</h3>
+          <p>Cross-platform file system watcher that monitors your <code>/pages</code>, <code>/public</code>, and <code>/layouts</code> directories for changes.</p>
+        </div>
+      </div>
+      <div class="feature-item" id="stack-layouts">
+        <div class="feature-item__icon">📐</div>
+        <div class="feature-item__content">
+          <h3>Layout Templates</h3>
+          <p>Custom template engine using HTML comments as front-matter and <code>{{ content }}</code> slots. No configuration needed.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about-usage" style="text-align: center; padding: 100px 24px;">
+  <div class="section__container">
+    <div class="code-block" style="max-width: 500px; margin: 0 auto; text-align: left;">
+      <div class="code-block__header">
+        <span class="code-block__dot code-block__dot--red"></span>
+        <span class="code-block__dot code-block__dot--yellow"></span>
+        <span class="code-block__dot code-block__dot--green"></span>
+        <span class="code-block__title">terminal</span>
+      </div>
+      <code>
+<span class="code-comment"># Install dependencies</span>
+<span class="code-green">$</span> npm install
+
+<span class="code-comment"># Start dev server with hot reload</span>
+<span class="code-green">$</span> npm run dev
+
+<span class="code-comment"># Build static files for production</span>
+<span class="code-green">$</span> npm run build
+      </code>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="site-footer">
+    <div class="footer__container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="/" class="nav__logo">
+            <span class="nav__logo-icon">⚡</span>
+            <span>Static<strong>Spark</strong></span>
+          </a>
+          <p class="footer__tagline">Simple. Fast. Beautiful.<br>Static sites done right.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/features">Features</a></li>
+
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Stack</h4>
+          <ul>
+            <li>HTML / CSS / JS</li>
+            <li>File-Based Routing</li>
+            <li>Hot Reload</li>
+            <li>Layout Templates</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 StaticSpark. Built with ⚡</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    // Highlight active nav link
+    document.querySelectorAll('.nav__link').forEach(link => {
+      if (link.dataset.route === '/about') {
+        link.classList.add('nav__link--active');
+      }
+    });
+  </script>
+</body>
+</html>

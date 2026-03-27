@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StaticSpark - A blazing fast static site">
+  <title>404 — StaticSpark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/globals.css">
+  <link rel="stylesheet" href="/css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__container">
+      <a href="/" class="nav__logo" id="nav-logo">
+        <span class="nav__logo-icon">⚡</span>
+        <span>Static<strong>Spark</strong></span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/" class="nav__link" data-route="/">Home</a></li>
+        <li><a href="/about" class="nav__link" data-route="/about">About</a></li>
+        <li><a href="/features" class="nav__link" data-route="/features">Features</a></li>
+
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main" id="main-content">
+    
+<section class="hero" id="error-404" style="min-height: calc(100vh - 64px); display: flex; align-items: center;">
+  <div class="hero__orb hero__orb--1"></div>
+  <div class="hero__orb hero__orb--2"></div>
+
+  <div class="hero__container" style="display: flex; flex-direction: column; align-items: center;">
+    <div class="stat__number" style="font-size: 8rem; line-height: 1; margin-bottom: 16px;">404</div>
+    <h1 class="hero__title" style="font-size: 2rem;">Page not found</h1>
+    <p class="hero__subtitle">
+      The page you're looking for doesn't exist or has been moved.
+    </p>
+    <a href="/" class="btn btn--primary" id="error-home">← Back to Home</a>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="site-footer">
+    <div class="footer__container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="/" class="nav__logo">
+            <span class="nav__logo-icon">⚡</span>
+            <span>Static<strong>Spark</strong></span>
+          </a>
+          <p class="footer__tagline">Simple. Fast. Beautiful.<br>Static sites done right.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/features">Features</a></li>
+
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Stack</h4>
+          <ul>
+            <li>HTML / CSS / JS</li>
+            <li>File-Based Routing</li>
+            <li>Hot Reload</li>
+            <li>Layout Templates</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 StaticSpark. Built with ⚡</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    // Highlight active nav link
+    document.querySelectorAll('.nav__link').forEach(link => {
+      if (link.dataset.route === '/404') {
+        link.classList.add('nav__link--active');
+      }
+    });
+  </script>
+</body>
+</html>
